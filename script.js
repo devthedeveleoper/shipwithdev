@@ -1,15 +1,15 @@
 
 const projects = [
   {
+    name: "Aurahub",
+    description: "Video Streaming Platform",
+    url: "https://aurahub.ashwathama249.workers.dev"
+  },
+  {
     name: "Stream Flow",
     description: "Live video streamer through link.",
     url: "https://stream-flow.ashwathama249.workers.dev"
   },
-  {
-    name: "Aurahub",
-    description: "Video Streaming Platform",
-    url: "https://aurahub.pages.dev"
-  }
 ];
 
 const projectList = document.getElementById("project-list");
